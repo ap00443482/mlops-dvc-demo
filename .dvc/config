@@ -1,0 +1,4 @@
+[core]
+    remote = localstorage
+['remote "localstorage"']
+    url = /Users/arunoday.prajapati/Library/CloudStorage/OneDrive-M.C.T.FZE/IITb/ML_Ops-Demo-12 Dec/dvc_demo_remote
